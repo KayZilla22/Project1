@@ -1,0 +1,98 @@
+:root{
+  --blush:#F8EDEF;
+  --champagne:#F7E7CE;
+  --mauve:#E8DCEB;
+  --ivory:#FFFCF7;
+  --ink:#2B2B2B;
+  --soft:#565250;
+  --gold:#C2A25A;
+  --shadow:0 12px 28px rgba(34,28,23,.10);
+  --radius:18px;
+  --radius-lg:26px;
+}
+
+/* Reset */
+*{ box-sizing:border-box }
+html{ scroll-behavior:smooth }
+body{
+  margin:0;
+  color:var(--soft);
+  background:
+    radial-gradient(1000px 600px at -10% -10%, rgba(248,237,239,.7), transparent 60%),
+    radial-gradient(900px 500px at 110% 0%, rgba(232,220,235,.6), transparent 55%),
+    var(--ivory);
+  font-family:"Inter", system-ui, sans-serif;
+  line-height:1.65;
+}
+
+/* Typography */
+h1,h2,h3{
+  font-family:"Playfair Display", Georgia, serif;
+  color:var(--ink);
+  line-height:1.2;
+  margin:0 0 .6em;
+}
+h1{ font-size:clamp(2rem,3.5vw,3rem) }
+h2{ font-size:clamp(1.4rem,2.4vw,2rem) }
+h3{ font-size:clamp(1.15rem,1.6vw,1.35rem) }
+
+/* Layout */
+main, header, footer{ width:min(960px, 92%); margin-inline:auto }
+main{ padding: clamp(20px, 4vw, 44px) }
+header, footer{ padding: 18px }
+
+/* Header */
+header{
+  position: sticky; top:0; z-index:10;
+  background:rgba(255,252,247,.82);
+  backdrop-filter: blur(8px);
+  border-bottom:1px solid rgba(194,162,90,.18);
+}
+header h1{
+  margin:0 0 .25rem;
+}
+header p a{
+  color:var(--ink); text-decoration:none; font-weight:600;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:2px;
+}
+header p a:hover{ filter:brightness(0.95) }
+
+/* Section cards */
+section{
+  background:linear-gradient(180deg, #fff, #fff8ef);
+  border:1px solid rgba(194,162,90,.20);
+  border-radius:var(--radius-lg);
+  padding: clamp(18px, 3.5vw, 28px);
+  margin: 18px 0;
+  box-shadow: var(--shadow);
+}
+section h2{
+  display:inline-block;
+  padding:.35rem .8rem;
+  border-radius:999px;
+  background:linear-gradient(180deg, #fff7ee, #fff);
+  border:1px solid rgba(194,162,90,.30);
+  box-shadow:0 6px 14px rgba(194,162,90,.12);
+  margin-bottom:.8rem;
+}
+
+/* Lists */
+ul, ol{ padding-left:1.2rem; margin:.2rem 0 0 }
+li{ margin:.4rem 0 }
+ul li{
+  list-style:none; position:relative; padding-left:1.1rem;
+}
+ul li::before{
+  content:""; position:absolute; left:0; top:.55em;
+  width:8px; height:8px; border-radius:50%;
+  background:linear-gradient(180deg, var(--gold), #d8c487);
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  color:#6c6764;
+  margin-top: 20px;
+  border-top:1px solid rgba(194,162,90,.18);
+}
